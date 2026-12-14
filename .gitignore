@@ -1,7 +1,6 @@
-cat > .gitignore <<'EOF'
 .terraform/
 *.tfstate
 *.tfstate.*
 crash.log
 *.tfvars
-EOF
+.DS_Store
